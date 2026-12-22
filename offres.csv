@@ -1,0 +1,79 @@
+operateur,type,cible,offre,prix_dh,taxe,details,page
+Inwi,mobile,particulier,Forfait 4h+2Go,49,TTC,illimité vers inwi après épuisement,32
+Inwi,mobile,particulier,Forfait 11Go+1h,49,TTC,WhatsApp illimité,32
+Inwi,mobile,particulier,Forfait 11h+11Go,99,TTC,,32
+Inwi,mobile,particulier,Forfait 25Go+1h,99,TTC,,32
+Inwi,mobile,particulier,Forfait 18Go+5h,99,TTC,,32
+Inwi,mobile,particulier,Forfait 2h+29Go,119,TTC,,32
+Inwi,mobile,particulier,Forfait 17h+17Go,149,TTC,,32
+Inwi,mobile,particulier,Forfait 33Go+3h,149,TTC,,32
+Inwi,mobile,particulier,Illimité appels+25Go,199,TTC,appels nationaux illimités,32
+Inwi,mobile,particulier,Illimité appels+50Go,249,TTC,appels nationaux illimités,32
+Inwi,mobile,particulier,Appels illimités+100Go,499,TTC,national et international zone 1,32
+Inwi,internet fixe,particulier,Fibre 50 Mbps,249,TTC,"50 Mbps 3 mois puis 20 Mbps, engagement 12 mois",49
+Inwi,internet fixe,particulier,Fibre 100 Mbps,349,TTC,100 Mbps 3 mois puis 20 Mbps,49
+Inwi,internet fixe,particulier,Fibre 200 Mbps promo,449,TTC,200 Mbps 3 mois puis 20 Mbps,49
+Inwi,internet fixe,particulier,Fibre 200 Mbps,649,TTC,engagement 12 mois,49
+Inwi,internet fixe,particulier,ADSL xtra 20 Mbps,149,TTC,149 DH pendant 12 mois puis 199 DH,51
+Inwi,internet mobile,particulier,4G 6Go,49,TTC,,57
+Inwi,internet mobile,particulier,4G 15Go,99,TTC,,57
+Inwi,internet mobile,particulier,4G 20Go,149,TTC,,57
+Inwi,internet mobile,particulier,4G 30Go,199,TTC,,57
+Inwi,internet mobile,particulier,4G 60Go,399,TTC,,57
+Orange,mobile,entreprise,Orange Pro 6h,59,TTC,"6h, 6Go, 100 SMS",1
+Orange,mobile,entreprise,Orange Pro 15h,99,TTC,"15h, 15Go, 500 SMS",1
+Orange,mobile,entreprise,Orange Pro 22h,149,TTC,"22h, 22Go, 500 SMS",1
+Orange,mobile,entreprise,Orange Pro 31h,199,TTC,"31h, 31Go, 1000 SMS",1
+Orange,mobile,entreprise,Illimité Pro National,199,TTC,"appels/SMS nationaux illimités, 25Go",1
+Orange,mobile,entreprise,Illimité Pro National+,299,TTC,national et internet illimités,1
+Orange,mobile,entreprise,Illimité Pro Silver,399,TTC,"national+Z1, 65Go, 1h roaming",1
+Orange,mobile,entreprise,Illimité Pro Gold,499,TTC,"national+Z1, data illimitée, roaming 1h et 1Go",1
+Orange,mobile,entreprise,Illimité Pro Premium,649,TTC,"national+Z1, data illimitée, roaming 2h et 2Go",1
+Orange,data mobile,entreprise,Pro Connect 11,59,TTC,"11Go, 1h",1
+Orange,data mobile,entreprise,Pro Connect 25,99,TTC,"25Go, 2h",1
+Orange,data mobile,entreprise,Pro Connect 40,149,TTC,"40Go, 4h",1
+Orange,data mobile,entreprise,Pro Connect 50,199,TTC,"50Go, 10h",1
+Orange,internet fixe,entreprise,Business Box 4G+,249,TTC,"4G illimitée (débit réduit selon 70Go et horaires), 2h30 d'appels",2
+Orange,internet fixe,entreprise,Business Box 4G Premium,349,TTC,"4G illimitée jusqu'à 30 Mbps, 10h",2
+Orange,internet fixe,entreprise,Business Box Fixe,249,TTC,"12 Mbps, 2h30",2
+Orange,internet fixe,entreprise,Business Box Fixe+,349,TTC,"30 Mbps, 10h, 24 mois",2
+Orange,internet fixe,entreprise,Fibre Pro 20M,249,TTC,"2h; installation 150, routeur 99",2
+Orange,internet fixe,entreprise,Fibre Pro 50M,349,TTC,3h; installation 150,2
+Orange,internet fixe,entreprise,Fibre Pro 100M,449,TTC,4h; installation 150,2
+Orange,internet fixe,entreprise,Fibre Pro 200M,649,TTC,6h; installation 150,2
+Orange,cloud/sécurité,entreprise,Pack Himaya,199,TTC,"antivirus, filtrage web",4
+Orange,cloud/sécurité,entreprise,Workspace Starter,59,HT,"par mois, 30Go",4
+Orange,cloud/sécurité,entreprise,Workspace Standard,115,HT,2To,4
+Orange,cloud/sécurité,entreprise,Workspace Plus,175,HT,5To,4
+Maroc Telecom,mobile,entreprise,Optimis plafonné 900min 15Go,89,TTC,prix engagement 24 mois; sans engagement 155 DH,8
+Maroc Telecom,mobile,entreprise,Optimis plafonné 900min 20Go,100,TTC,prix engagement 24 mois; sans engagement 179 DH,8
+Maroc Telecom,mobile,entreprise,Optimis plafonné 1200min 25Go,133,TTC,prix engagement 24 mois; sans engagement 227 DH,8
+Maroc Telecom,mobile,entreprise,Optimis plafonné 1500min 20Go,133,TTC,prix engagement 24 mois; sans engagement 227 DH,8
+Maroc Telecom,mobile,entreprise,Optimis plafonné 2100min 35Go,189,TTC,prix engagement 24 mois; sans engagement 323 DH,8
+Maroc Telecom,mobile,entreprise,Optimis plafonné 2400min 30Go,195,TTC,prix engagement 24 mois; sans engagement 331 DH,8
+Maroc Telecom,mobile,entreprise,Optimis plafonné 3000min 40Go,245,TTC,prix engagement 24 mois; sans engagement 415 DH,8
+Maroc Telecom,mobile,entreprise,FIE 300min 6Go,49,TTC,24 mois; sans eng. 83,12
+Maroc Telecom,mobile,entreprise,FIE 660min 11Go,69,TTC,24 mois; sans eng. 115,12
+Maroc Telecom,mobile,entreprise,Illimité National 30Go,179,TTC,24 mois; sans eng. 300,13
+Maroc Telecom,mobile,entreprise,Illimité National et International 50Go,279,TTC,24 mois; sans eng. 479,13
+Maroc Telecom,mobile,entreprise,Tout Illimité,399,TTC,24 mois; sans eng. 719,14
+Maroc Telecom,mobile,entreprise,Illimité National 5G 50Go,220,TTC,24 mois; sans eng. 372,14
+Maroc Telecom,mobile,entreprise,Illimité Nat+Int 5G 70Go,299,TTC,24 mois; sans eng. 527,14
+Maroc Telecom,mobile,entreprise,Tout Illimité 5G,429,TTC,24 mois; sans eng. 779,15
+Maroc Telecom,data mobile,entreprise,Data 30Go+60min,72,TTC,24 mois; sans eng. 121,23
+Maroc Telecom,data mobile,entreprise,Data 60Go+60min,139,TTC,24 mois; sans eng. 236,23
+Maroc Telecom,data mobile,entreprise,Data 90Go+60min,207,TTC,24 mois; sans eng. 348,23
+Maroc Telecom,data mobile,entreprise,Data 135Go+60min,307,TTC,24 mois; sans eng. 519,23
+Maroc Telecom,data mobile,entreprise,Box 4G+ 70Go+1h,199,TTC,,23
+Maroc Telecom,data mobile,entreprise,Box 4G+ 90Go+2h,350,TTC,,23
+Maroc Telecom,internet fixe,entreprise,Fibre 100M,400,TTC,10h mobile,22
+Maroc Telecom,internet fixe,entreprise,Fibre 200M,500,TTC,20h mobile,22
+Maroc Telecom,internet fixe,entreprise,Fibre 500M,800,TTC,50h mobile,22
+Maroc Telecom,internet fixe,entreprise,Fibre 1G,1000,TTC,50h mobile,22
+Maroc Telecom,internet fixe,entreprise,ADSL Pro 8M,149,TTC,engagement 6 mois,22
+Maroc Telecom,internet fixe,entreprise,ADSL Pro 12M,199,TTC,,22
+Maroc Telecom,internet fixe,entreprise,ADSL Pro 20M,399,TTC,,22
+Maroc Telecom,internet fixe,entreprise,VSAT 10M 6Go,779,TTC,satellite,22
+Maroc Telecom,internet fixe,entreprise,VSAT 10M 20Go,1400,TTC,satellite,22
+Maroc Telecom,internet fixe,entreprise,Box 5G 100M,400,TTC,"box à acquérir, frais de service 200 DH",24
+Maroc Telecom,internet fixe,entreprise,Box 5G 200M,500,TTC,idem,24
